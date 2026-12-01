@@ -27,7 +27,7 @@
     "@nestjs/platform-fastify": "12.6.3",
     "@nestjs/serve-static": "12.1.1",
     "@typegoose/typegoose": "13.5.0",
-    "@apollo/server": "5.5.2",
+    "@apollo/server": "5.5.3",
     "apollo-server-fastify": "3.13.0",
     "class-validator": "0.15.1",
     "dotenv": "18.0.10",
