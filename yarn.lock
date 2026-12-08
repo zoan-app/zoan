@@ -5463,15 +5463,15 @@
   dependencies:
     tslib "^2.4.0"
 
-"@typegoose/typegoose@13.5.0":
-  version "13.5.0"
-  resolved "https://registry.yarnpkg.com/@typegoose/typegoose/-/typegoose-13.5.0.tgz#c1a3ab9f3d101df984b089498e135bf4ad7729b2"
-  integrity sha512-RnOq5DK3u/X2JrenVRttxu/UDTH3cruHT+oNuZXHBYjNRe3x7ftGM27vD0R+xFFlBzRYLpEH8NLPmaM4C2cPZQ==
+"@typegoose/typegoose@13.6.0":
+  version "13.6.0"
+  resolved "https://registry.yarnpkg.com/@typegoose/typegoose/-/typegoose-13.6.0.tgz#f3961ff385e4a3004419783089b370d4e0c06ad9"
+  integrity sha512-VcjjVvBKtY+by/PBRc99hGcipsSngjFA7f2rZO3mgZd9bjPLquvf+a1Tzp2I8Z1U7Cy+JgPlxn+Rtk8pMP/rAg==
   dependencies:
     lodash "^4.17.20"
     loglevel "^1.9.2"
     reflect-metadata "^0.2.2"
-    semver "^7.7.3"
+    semver "^7.8.6"
     tslib "^2.8.1"
 
 "@types/babel__core@^7.0.0":
@@ -17549,6 +17549,11 @@ semver@^7.8.5:
   version "7.8.5"
   resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.5.tgz#39b646037dd50c14fb451e7e4cac58ed8b863f69"
   integrity sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==
+
+semver@^7.8.6:
+  version "7.8.6"
+  resolved "https://registry.yarnpkg.com/semver/-/semver-7.8.6.tgz#67c0cda133a3ceb6f70b803e67625bf969000424"
+  integrity sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==
 
 send@0.17.1:
   version "0.17.1"
