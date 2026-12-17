@@ -3205,10 +3205,10 @@
   dependencies:
     dequal "^2.0.3"
 
-"@fastify/middie@9.3.9":
-  version "9.3.9"
-  resolved "https://registry.yarnpkg.com/@fastify/middie/-/middie-9.3.9.tgz#ca9f263baea7862aa8e985361a6b5aa98b09f3ff"
-  integrity sha512-rQurVm1gDVF+k5H0I+hpk7UEtldJ2SeHPyNnhuVcDjsAxla1vbQKCQjgqnmHUk9shqswZC7vZdx0gNMjF5YKeA==
+"@fastify/middie@9.4.0":
+  version "9.4.0"
+  resolved "https://registry.yarnpkg.com/@fastify/middie/-/middie-9.4.0.tgz#9742d0b81e801015d24b9e76de296bb6cf61e61c"
+  integrity sha512-Usy7s1kd2PtJe6PNRa54uGomdOkZY6CJH0j9BMy6KfmPZ/+On7JBVSw2xYdOuKYKp9RPBTCmKHiiWxlVi83ENg==
   dependencies:
     "@fastify/error" "^4.0.0"
     fastify-plugin "^6.0.0"
@@ -4517,10 +4517,10 @@
     tsconfig-paths "4.2.0"
     typescript "~6.0.2"
 
-"@nestjs/common@12.7.0":
-  version "12.7.0"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.0.tgz#27f510166864e46e5f8671a00ddf860df722cb32"
-  integrity sha512-V7EzM69SjClol6kPrnq/u3RlDQoq6aQUN4iWIuqoZQ/CxX9LRrGLyQYPDHCleI2Jts8f2/T7Wph1cU3FQ3/dnQ==
+"@nestjs/common@12.7.2":
+  version "12.7.2"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.2.tgz#0bfa1091c9132fe61b56dbc9ed11f50d8bb943b2"
+  integrity sha512-ixYeoVcHczGv77+LmNLxo452TKOxBGkXC0nTcsPPWOM+NNdwUeASwIhRmth3CHTwP/GiTenTbWvrfUwtXM6CUQ==
   dependencies:
     uid "2.0.2"
     "@standard-schema/spec" "1.1.0"
@@ -4529,10 +4529,10 @@
     load-esm "1.0.3"
     tslib "2.9.1"
 
-"@nestjs/core@12.7.0":
-  version "12.7.0"
-  resolved "https://registry.yarnpkg.com/@nestjs/core/-/core-12.7.0.tgz#365f9668905e0734b2ea3337e72ff43ceff140b3"
-  integrity sha512-QTbbA0H6XOUuGMfL/egSbH3na+c7PrwOcfvg4yHftACrjI3n7pirRymblwyS3/XvZuc+dzW/+wTwAAQj9DfbOg==
+"@nestjs/core@12.7.2":
+  version "12.7.2"
+  resolved "https://registry.yarnpkg.com/@nestjs/core/-/core-12.7.2.tgz#6676e22d00e33c66151bea61cdd4b8e157717f0d"
+  integrity sha512-6cEGT7QCZ7BsILxHaKG2LHU5+ICENLI7BN83vvUmpyWpXJJSxjCP69QIWe10pNzOtFOcQ1asmNi3WLanI30V/g==
   dependencies:
     uid "2.0.2"
     "@standard-schema/spec" "1.1.0"
@@ -4564,10 +4564,10 @@
   resolved "https://registry.yarnpkg.com/@nestjs/mapped-types/-/mapped-types-12.0.1.tgz#847f32994bed00790c1700289e79b48552bb8b08"
   integrity sha512-AHkgYt6UgJ5XBE3v4zGUUdfPD7kCGBzOa/uHfOYkkRTfojYWLRCCdAJiyWNpIFHCySJH/MR2F/z4MrMo5YheHg==
 
-"@nestjs/platform-express@12.7.0":
-  version "12.7.0"
-  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-12.7.0.tgz#cbd96ba6abd72ed9477b19d1d2a3506c5592a69c"
-  integrity sha512-jbJMEcDWY7Ju1Aade0SrQq2iDC7/nAjnbjmB6AspFGq42NDGiWFSLtiiewdNGmc+d9yq+nqiewQ99aCgLPdzOA==
+"@nestjs/platform-express@12.7.2":
+  version "12.7.2"
+  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-12.7.2.tgz#5146e15a8951e83aa656f4eb242afc5585338efd"
+  integrity sha512-3fSr3OwqINHJuIg0zd+V6/2aOLnfFyj0HNnej9k4t1nvHTqjVHd/KBOu9q3wavpgCm2HIzGWTahkPsqPSG/sXA==
   dependencies:
     cors "2.8.6"
     express "5.3.0"
@@ -4575,18 +4575,18 @@
     path-to-regexp "8.4.2"
     tslib "2.9.1"
 
-"@nestjs/platform-fastify@12.7.0":
-  version "12.7.0"
-  resolved "https://registry.yarnpkg.com/@nestjs/platform-fastify/-/platform-fastify-12.7.0.tgz#136c90f187843e2757a47478b454f39d25a2f3ba"
-  integrity sha512-8U0YraW6mChfU/FcJNnRy5aAZbI6SAmsJnWfUZye7UUPaT5D0ugZ/Usj/Yi8JOiyaxJDyUFuf9rNzA2D7tr86Q==
+"@nestjs/platform-fastify@12.7.2":
+  version "12.7.2"
+  resolved "https://registry.yarnpkg.com/@nestjs/platform-fastify/-/platform-fastify-12.7.2.tgz#a70fb083a2d29bd18bcbccb4bb4eba29e0329ab7"
+  integrity sha512-XvepBstRlV2qZOjGBFQ8Plopbecgr4JreTu8dOoxGG/f/QOk/UlfF4ox4yevnFbpQPd9v1E0xU4nR02hZnLQnQ==
   dependencies:
     "@fastify/cors" "11.4.3"
     "@fastify/formbody" "9.0.2"
-    "@fastify/middie" "9.3.9"
+    "@fastify/middie" "9.4.0"
     fast-querystring "1.1.2"
-    fastify "5.12.8"
+    fastify "5.12.10"
     find-my-way "9.10.2"
-    light-my-request "6.8.1"
+    light-my-request "6.8.4"
     path-to-regexp "8.4.2"
     tslib "2.9.1"
 
@@ -4619,10 +4619,10 @@
   dependencies:
     path-to-regexp "8.4.2"
 
-"@nestjs/testing@12.7.0":
-  version "12.7.0"
-  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-12.7.0.tgz#9fd1924c28213d364b85923dd8a4250e4e0d873d"
-  integrity sha512-B1IAjzzyNY11QUe1R8mKdGCYRm9M/ZNjycbXFAx5cC8RYNQ66S6vviESwpi5/8mGBR+1VCQQTLt+p6OQuKu4sQ==
+"@nestjs/testing@12.7.2":
+  version "12.7.2"
+  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-12.7.2.tgz#4832b237f384559c916e315fc0123e548059aaf7"
+  integrity sha512-GvgVXGAomtRfRr1P+LD45LYNigUxsrbAQ1jY6i6qHRlJzgDkFFzeSWCHkYa9fzkQPmo1ueVUMLExaNWHCriqdg==
   dependencies:
     tslib "2.9.1"
 
@@ -10985,10 +10985,10 @@ fastify-plugin@^6.0.0:
   resolved "https://registry.yarnpkg.com/fastify-plugin/-/fastify-plugin-6.0.0.tgz#7cd659c6aad5f3bf07b4c59205412351a47d39c8"
   integrity sha512-fZOty7z3O7vOliF6d8bHE3wiEh1KcNnKEQensSgTk9C1DvN6nRLS++XVd86v33Hw/8u9Un8A1zDrQ8ujcQDHEg==
 
-fastify@5.12.8:
-  version "5.12.8"
-  resolved "https://registry.yarnpkg.com/fastify/-/fastify-5.12.8.tgz#1465a8219391618e5201696042c6de0105070a49"
-  integrity sha512-moP8exb2sCHLUbJkwp+I6C0padhy4D8lp0SdmzY7HhSdZuqm7O/u3o2aq7u8okaQ//33QDzj3G/u+FsSdB8Qzw==
+fastify@5.12.10:
+  version "5.12.10"
+  resolved "https://registry.yarnpkg.com/fastify/-/fastify-5.12.10.tgz#c4b60fa42f810ee21d4252468e368ee3e810b3fb"
+  integrity sha512-ieKIElsU4FcDj/7IQ9y3WivB9MKY7z5c7g3MkKysqb+kW2aG5cQ9SPTY8DD7sM8uqWq1/PidFT/6GczhUZaaMg==
   dependencies:
     "@fastify/ajv-compiler" "^4.0.5"
     "@fastify/error" "^4.0.0"
@@ -14212,15 +14212,15 @@ libphonenumber-js@^1.11.1:
   resolved "https://registry.yarnpkg.com/libphonenumber-js/-/libphonenumber-js-1.12.7.tgz#e4372cdee413b64bb1600dfde293a7fdc1ba812a"
   integrity sha512-0nYZSNj/QEikyhcM5RZFXGlCB/mr4PVamnT1C2sKBnDDTYndrvbybYjvg+PMqAndQHlLbwQ3socolnL3WWTUFA==
 
-light-my-request@6.8.1:
-  version "6.8.1"
-  resolved "https://registry.yarnpkg.com/light-my-request/-/light-my-request-6.8.1.tgz#94259477da0710f02d19f609377a7c0fb89e2d7a"
-  integrity sha512-20biUK0HAIPG9BZOK3/4s8uVAkAoi1+qW55lciHZCR0puTWipBgyMPEUjqXDWLjsZeqfO6DGsuwW5eyfsTGtyg==
+light-my-request@6.8.4:
+  version "6.8.4"
+  resolved "https://registry.yarnpkg.com/light-my-request/-/light-my-request-6.8.4.tgz#cf7d201ce626cf66eda1448dcd2073b446883f91"
+  integrity sha512-As7TK6TLedSWqXyRhISJw2BHXYFsxI7CzmuX2nyJYsh3S7GRoVg/zXpAMbl4SY3Masq8wE/Y0n7a5SSpiNqFAQ==
   dependencies:
     "@fastify/deepmerge" "^3.1.0"
     cookie "^2.0.0"
     process-warning "^5.0.0"
-    set-cookie-parser "^3.0.1"
+    set-cookie-parser "^4.0.0"
 
 light-my-request@^6.0.0:
   version "6.5.1"
@@ -17640,10 +17640,10 @@ set-cookie-parser@^2.6.0:
   resolved "https://registry.yarnpkg.com/set-cookie-parser/-/set-cookie-parser-2.7.0.tgz#ef5552b56dc01baae102acb5fc9fb8cd060c30f9"
   integrity sha512-lXLOiqpkUumhRdFF3k1osNXCy9akgx/dyPZ5p8qAg9seJzXr5ZrlqZuWIMuY6ejOsVLE6flJ5/h3lsn57fQ/PQ==
 
-set-cookie-parser@^3.0.1:
-  version "3.1.4"
-  resolved "https://registry.yarnpkg.com/set-cookie-parser/-/set-cookie-parser-3.1.4.tgz#a3b41b152fc9bad233498a0f7aee3927e1fe31da"
-  integrity sha512-iEmdEew+Tn1BwMGMP8LzGBEPC7Mf1sySjglCeEPb/Vchm9bnGezePvacYcId+fGprQzIng+TBkzqfJ/qS7AsBg==
+set-cookie-parser@^4.0.0:
+  version "4.1.0"
+  resolved "https://registry.yarnpkg.com/set-cookie-parser/-/set-cookie-parser-4.1.0.tgz#3a407002a3752d077f3e75e181db5d77130c6a63"
+  integrity sha512-xUuw8g+pNPd2igZY+VqbmZMgnycFUxzuHF/nGLUaFiDg7OulgS8zDv47yjd77qSJONz/WHb0VFqrN7e7gqHqWg==
 
 set-function-length@^1.1.1:
   version "1.1.1"
