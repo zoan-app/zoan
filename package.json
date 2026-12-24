@@ -21,7 +21,7 @@
     "lint-staged": "17.7.1",
     "prettier": "3.10.3",
     "typescript": "7.1.2",
-    "vercel": "69.6.0"
+    "vercel": "69.10.0"
   },
   "resolutions": {
     "prettier": "3.10.3"
