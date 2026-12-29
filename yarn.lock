@@ -4621,10 +4621,10 @@
     path-to-regexp "8.4.2"
     tslib "2.9.1"
 
-"@nestjs/graphql@14.3.0":
-  version "14.3.0"
-  resolved "https://registry.yarnpkg.com/@nestjs/graphql/-/graphql-14.3.0.tgz#32522fdd152983ab806d27a37d01aea5056cc006"
-  integrity sha512-wbvir56jJrlFRIXMS/+dUcvbtKcM7h1dp1dtnvg/c4C/+jpJbgtN2FsnE73frkn4Xgx7dC0xYWbTmPZ4X60prA==
+"@nestjs/graphql@14.3.2":
+  version "14.3.2"
+  resolved "https://registry.yarnpkg.com/@nestjs/graphql/-/graphql-14.3.2.tgz#5eedd99aab13a03d819a028368ae8294f9626c52"
+  integrity sha512-p8ExN/gW36gFCSVo8m/zh8JeDIQYB+HuijTOsETqfYiBdlVUeeeWC6GzeNAO2jXLVBDNyZikCSq06wgiPGksfw==
   dependencies:
     "@graphql-tools/merge" "9.2.8"
     "@graphql-tools/schema" "10.1.5"
