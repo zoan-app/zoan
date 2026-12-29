@@ -11874,10 +11874,10 @@ graphql-ws@6.4.3:
   resolved "https://registry.yarnpkg.com/graphql-ws/-/graphql-ws-6.4.3.tgz#a879456f6df5350fd70cfe6394fcafded8ed06a3"
   integrity sha512-wdnv6+iQF0U3rPeaoCALqyFHLE7zansTAqBnsrbwyzgj/Iu0kaglAsA8k3nGDHu9AmeGOQI3uH6C+ojz3DO9AA==
 
-graphql@17.1.0:
-  version "17.1.0"
-  resolved "https://registry.yarnpkg.com/graphql/-/graphql-17.1.0.tgz#8ae1d3ad214fd99d59cb7a67b9c96419701191c8"
-  integrity sha512-JKCOa7rSQNrket/JFhuua86hljUO+IIpyUHfKxlKD6FEfbrLX8jc1FDrA0KPKI+s8OspBCF/5npYccAICHXPpQ==
+graphql@17.2.0:
+  version "17.2.0"
+  resolved "https://registry.yarnpkg.com/graphql/-/graphql-17.2.0.tgz#16114a6905430c2c6a20093cf817ea6bbe1a29bd"
+  integrity sha512-lK/IAo0D0XU7U9cdLRhPtcNT1YzqSf1F4sutsrZhYNDe/pro6sRWk3gWGX6bhximts3AVh7Td1sPoMNSr+w1/w==
 
 gzip-size@^6.0.0:
   version "6.0.0"
