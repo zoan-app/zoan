@@ -18936,10 +18936,10 @@ ts-jest@29.4.16:
     type-fest "^4.41.0"
     yargs-parser "^21.1.1"
 
-ts-loader@10.0.0:
-  version "10.0.0"
-  resolved "https://registry.yarnpkg.com/ts-loader/-/ts-loader-10.0.0.tgz#13ee0c2e8579b573b8a27e6a7becb9aa43e6faf4"
-  integrity sha512-yXNA40inaJeU0SIq6/DtbLjNCCAPuPUXXMib0+BoUTKA/i7Nmv+TqNC2ZeJBqxa5Caz/QVhulbt2aHN4BF9hJQ==
+ts-loader@10.0.1:
+  version "10.0.1"
+  resolved "https://registry.yarnpkg.com/ts-loader/-/ts-loader-10.0.1.tgz#d65998e7870f0d55d051a1aa2a95a8ac4c321cc9"
+  integrity sha512-AnHEDOAE/bSUDAzfgSC9N430J27Zp0EQy2mn/3TPhzWKhmMn+RJrkvzJMLKTi0MtPFEU8QavvBxsdX+WPh4eHQ==
   dependencies:
     picocolors "^1.1.1"
     picomatch "^4.0.0"
