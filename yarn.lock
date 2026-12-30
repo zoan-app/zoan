@@ -4597,22 +4597,21 @@
     tsconfig-paths "4.2.0"
     typescript "~6.0.2"
 
-"@nestjs/common@12.7.6":
-  version "12.7.6"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.6.tgz#dc2edc29670eac60a3339efcb4871b1743cd2276"
-  integrity sha512-axI2hJGeunoKLQl4NA2edD95sVsWueJF24IrWbXSzJ0qT96sAW/x3qutxds6DXDiQad/AKdRUg+QM+QAmgqIVw==
+"@nestjs/common@12.8.0":
+  version "12.8.0"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.8.0.tgz#4e24e66d7cfc70407328fc4f3f5e8ce24548d02b"
+  integrity sha512-YeuIzOVgo/hGiKdNXlPZErrinLpl+1DKhGaEbqfWtCDfau8ytPsvXHfG9kYnIE5yLXoIcAJ6QlWC0D1Ucqyyiw==
   dependencies:
     uid "2.0.2"
     "@standard-schema/spec" "1.1.0"
     file-type "22.3.0"
     iterare "1.2.1"
-    load-esm "1.0.3"
     tslib "2.9.1"
 
-"@nestjs/core@12.7.6":
-  version "12.7.6"
-  resolved "https://registry.yarnpkg.com/@nestjs/core/-/core-12.7.6.tgz#ebdeff79b6cd3bff487bd751a47ca905313a0aac"
-  integrity sha512-m3Qi5Gmfp9fean2IuhSUHeemxPpYpmcrmRIXF3LYRpCMynFaWytJVhuIAJHrp68FswR2eQLPx0za619s391zgg==
+"@nestjs/core@12.8.0":
+  version "12.8.0"
+  resolved "https://registry.yarnpkg.com/@nestjs/core/-/core-12.8.0.tgz#dd00be77e6bbe9c0d264ae598622255660d6d1e6"
+  integrity sha512-e4A9diywewoML34CYvAsZgRK4sJsA2pd7OOT1rGUFan1r8Ixpzpcbsn4JeBRfaunGHF06IfYzh2JkBTdwEDtyg==
   dependencies:
     uid "2.0.2"
     "@standard-schema/spec" "1.1.0"
@@ -4644,10 +4643,10 @@
   resolved "https://registry.yarnpkg.com/@nestjs/mapped-types/-/mapped-types-12.0.1.tgz#847f32994bed00790c1700289e79b48552bb8b08"
   integrity sha512-AHkgYt6UgJ5XBE3v4zGUUdfPD7kCGBzOa/uHfOYkkRTfojYWLRCCdAJiyWNpIFHCySJH/MR2F/z4MrMo5YheHg==
 
-"@nestjs/platform-express@12.7.6":
-  version "12.7.6"
-  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-12.7.6.tgz#0c3a8a1fedb1bd7a87b84def32cba7f1dfbd5b6e"
-  integrity sha512-L7Q7sqzJQFUhOlArRkoW46T4Eqk+JZmN3S4Qj9Lca/d+16e8jNIWhIx0+NgypY6dGd76jkoRac6QLYsawCaReA==
+"@nestjs/platform-express@12.8.0":
+  version "12.8.0"
+  resolved "https://registry.yarnpkg.com/@nestjs/platform-express/-/platform-express-12.8.0.tgz#78f086ae8e88c789567775d4879175d97b00fcba"
+  integrity sha512-QnCfmhfjcAtXpMg8cov9qoqKv8uyVyFbKhoLlf2olyOvetCPnxzRtzl3LMIO27LM0zly6dd48AtKZ6tJ7P6e3Q==
   dependencies:
     cors "2.8.6"
     express "5.3.0"
@@ -4655,10 +4654,10 @@
     path-to-regexp "8.4.2"
     tslib "2.9.1"
 
-"@nestjs/platform-fastify@12.7.6":
-  version "12.7.6"
-  resolved "https://registry.yarnpkg.com/@nestjs/platform-fastify/-/platform-fastify-12.7.6.tgz#107f1cf5f543725ed382261f38cb2a84251ac1e7"
-  integrity sha512-CdyTf25BCY81KcqvotAEVxPoKaZrwEG0ZvJ9zdkIAakkh5ZZ6C7wuJ8W3hPV/KAl6O0177fnE9FK5mdi44+lRQ==
+"@nestjs/platform-fastify@12.8.0":
+  version "12.8.0"
+  resolved "https://registry.yarnpkg.com/@nestjs/platform-fastify/-/platform-fastify-12.8.0.tgz#17b2e37e7ee715ea29874c09c04f62ad318aeeb3"
+  integrity sha512-7S3O8Y0sCrnB7CJw+vYvcjHOgXlNc/ZZIcvOLa1/JE66KmDcifK0xYxTiVzWRWBs/3Dt4DPU5yQhVahoR8XWoQ==
   dependencies:
     "@fastify/cors" "11.4.3"
     "@fastify/formbody" "9.0.2"
@@ -4667,6 +4666,7 @@
     fastify "5.12.10"
     find-my-way "9.10.2"
     light-my-request "6.8.4"
+    mime-types "3.0.2"
     path-to-regexp "8.4.2"
     tslib "2.9.1"
 
@@ -4701,10 +4701,10 @@
   dependencies:
     path-to-regexp "8.4.2"
 
-"@nestjs/testing@12.7.6":
-  version "12.7.6"
-  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-12.7.6.tgz#684f7bd479203f0296fb307ddb62faa97122dbe6"
-  integrity sha512-Ljim5odS1Qbe2f51oFOn/RHPqvBg8Y2LTcqS8589sS+MrrJA8Svb8MwvdTWyDBqiXQdfQOAvMYbkAr8CHjiBGg==
+"@nestjs/testing@12.8.0":
+  version "12.8.0"
+  resolved "https://registry.yarnpkg.com/@nestjs/testing/-/testing-12.8.0.tgz#96557874c1b2dba3bba20872448be49cd9910693"
+  integrity sha512-hbDS2qWglzgnKtR2Pa/EPZGn+EXL5cUKsryADqv/NARf2uXMe56JAa6ahf8NK+vBb5eoyh3t08lJgoFtYbg+Mw==
   dependencies:
     tslib "2.9.1"
 
@@ -14276,11 +14276,6 @@ lint-staged@17.7.1:
   optionalDependencies:
     yaml "^2.9.1"
 
-load-esm@1.0.3:
-  version "1.0.3"
-  resolved "https://registry.yarnpkg.com/load-esm/-/load-esm-1.0.3.tgz#2073afe3da63902c323e80d9f135c301173ac92c"
-  integrity sha512-v5xlu8eHD1+6r8EHTg6hfmO97LN8ugKtiXcy5e6oN72iD2r6u0RPfLl6fxM+7Wnh2ZRq15o0russMst44WauPA==
-
 loader-runner@^4.2.0:
   version "4.2.0"
   resolved "https://registry.yarnpkg.com/loader-runner/-/loader-runner-4.2.0.tgz#d7022380d66d14c5fb1d496b89864ebcfd478384"
@@ -14628,6 +14623,13 @@ mime-types@2.1.35, mime-types@^2.1.35:
   integrity sha512-ZDY+bPm5zTTF+YpCrAU9nK0UgICYPT0QtT1NZWFv4s++TNkcgVaT0g6+4R2uI4MjQjzysHB1zxuWL50hzaeXiw==
   dependencies:
     mime-db "1.52.0"
+
+mime-types@3.0.2:
+  version "3.0.2"
+  resolved "https://registry.yarnpkg.com/mime-types/-/mime-types-3.0.2.tgz#39002d4182575d5af036ffa118100f2524b2e2ab"
+  integrity sha512-Lbgzdk0h4juoQ9fCKXW4by0UJqj+nOOrI9MJ1sSj4nI8aI2eo1qmvQEie4VD1glsS250n15LsWsYtCugiStS5A==
+  dependencies:
+    mime-db "^1.54.0"
 
 mime-types@^2.1.12, mime-types@^2.1.27, mime-types@~2.1.17, mime-types@~2.1.24:
   version "2.1.28"
