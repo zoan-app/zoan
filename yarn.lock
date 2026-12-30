@@ -6448,35 +6448,35 @@
   dependencies:
     "@vercel/backends" "39.0.0"
 
-"@vercel/cli-auth@0.4.10":
-  version "0.4.10"
-  resolved "https://registry.yarnpkg.com/@vercel/cli-auth/-/cli-auth-0.4.10.tgz#58946c708dd32d758e68d0d891a2347b20fa4a79"
-  integrity sha512-IIIMtlWqlJYEsoF3uKozQfm4M3/bQujU6cZulJmoN6GMApZeGenJQnB4U51DW8VP2t/MiQfYYCRj8tQc8OPWBg==
+"@vercel/cli-auth@0.4.11":
+  version "0.4.11"
+  resolved "https://registry.yarnpkg.com/@vercel/cli-auth/-/cli-auth-0.4.11.tgz#eea9340dc05b0ace7db9ece7992a018082f9d6ed"
+  integrity sha512-J8TLJQkB7g9a2mVV93ymrWDVGj+Cu2QWewDdO0BVpUCtHPOQT3pv8vYRrFihYTzLqQj40pu7J6T8xbxd1ErfXw==
   dependencies:
     "@napi-rs/keyring" "1.2.0"
-    "@vercel/cli-config" "0.6.4"
+    "@vercel/cli-config" "0.6.5"
     async-listen "3.0.0"
     open "8.4.0"
     zod "^4.6.6"
 
-"@vercel/cli-config@0.6.4":
-  version "0.6.4"
-  resolved "https://registry.yarnpkg.com/@vercel/cli-config/-/cli-config-0.6.4.tgz#efcc30697abc9aee64ae4246a2bcd4d9e92393db"
-  integrity sha512-uzzTXQs08K3hrLRXQyk1d2D/5vc8+X4huEpi+p1q4kOka815Cruj2cuaQYeRqTOoxGSU6Vyzl7qTgEWq160g/Q==
+"@vercel/cli-config@0.6.5":
+  version "0.6.5"
+  resolved "https://registry.yarnpkg.com/@vercel/cli-config/-/cli-config-0.6.5.tgz#c54e0ad052c384c73c702b961a8edd15b90cd024"
+  integrity sha512-GS0Mln18EqcFyjwAJwIG7CE82KdPciv14o8Pp0n0PABBJUEpOrYhA7epVo2i6nIYM5kTnNmxga6gVQgNiXrUGQ==
   dependencies:
     xdg-app-paths "5.1.0"
     zod "^4.6.6"
 
-"@vercel/cli-support@69.10.0":
-  version "69.10.0"
-  resolved "https://registry.yarnpkg.com/@vercel/cli-support/-/cli-support-69.10.0.tgz#1761f1f9b2fb1b13fbc1bbe7905854217ed145c1"
-  integrity sha512-aGtqkP/HwwyM1ObgZENRB62DR6oeLV38zjad/O1OkvwtZj2oOtY/+Yw07sc776QqMtcgE+7ALzSwasfLlKV59Q==
+"@vercel/cli-support@69.11.1":
+  version "69.11.1"
+  resolved "https://registry.yarnpkg.com/@vercel/cli-support/-/cli-support-69.11.1.tgz#d13fbd7dbed67858e1c15065b81f5d475dd7773a"
+  integrity sha512-90+vowtWWqcd9MT7TGi7n70FDdW/eFqIS2rUcwSmEnCfLzazJVTQn+6lAaLeJn/8q5QHdB14I1Y58R1pK29p9Q==
   dependencies:
     "@vercel/backends" "39.0.0"
     "@vercel/build-utils" "15.17.0"
-    "@vercel/cli-auth" "0.4.10"
-    "@vercel/cli-config" "0.6.4"
-    "@vercel/container" "39.0.1"
+    "@vercel/cli-auth" "0.4.11"
+    "@vercel/cli-config" "0.6.5"
+    "@vercel/container" "39.1.0"
     "@vercel/detect-agent" "2.0.2"
     "@vercel/elysia" "39.0.0"
     "@vercel/express" "39.0.0"
@@ -6488,7 +6488,7 @@
     "@vercel/hydrogen" "40.0.0"
     "@vercel/koa" "39.0.0"
     "@vercel/nestjs" "39.0.0"
-    "@vercel/next" "43.0.1"
+    "@vercel/next" "43.0.2"
     "@vercel/node" "44.0.0"
     "@vercel/prepare-flags-definitions" "0.8.0"
     "@vercel/python" "45.0.0"
@@ -6509,10 +6509,10 @@
     uuid "14.0.1"
     zod "4.6.7"
 
-"@vercel/container@39.0.1":
-  version "39.0.1"
-  resolved "https://registry.yarnpkg.com/@vercel/container/-/container-39.0.1.tgz#59c0cf84d9bf2e3ce6112706b5d72c593e610e9e"
-  integrity sha512-+711pnW7JqZaZRflpfv6AMXKChAXxXdP2+Akykp+ga3MEfnrI0WbXkrzDG7HzlRvqpIzqXEe2TR6Y4hcoHmtVA==
+"@vercel/container@39.1.0":
+  version "39.1.0"
+  resolved "https://registry.yarnpkg.com/@vercel/container/-/container-39.1.0.tgz#50d9d1e78f65c36e112fb276a78608831ba95528"
+  integrity sha512-cR3z3EEVA2IBybKJ9rPHF6vtMQd5sr170PhCiw8QsFfRNGv9GzX3pmrK9gMTbBtHVOOjWm9W67zxZJ/AL02HtA==
   dependencies:
     smol-toml "1.5.2"
     tar "7.5.11"
@@ -6645,12 +6645,12 @@
     "@vercel/node" "44.0.0"
     "@vercel/static-config" "3.4.9"
 
-"@vercel/next@43.0.1":
-  version "43.0.1"
-  resolved "https://registry.yarnpkg.com/@vercel/next/-/next-43.0.1.tgz#f3889beb748d780b13f9d820666c1e6d351c984e"
-  integrity sha512-cmBEfwip1nr15Ur9Ii2J1a+bH5zGYSXEUr4hNQCJ+FuHfQNWROCn17h9nSpcSGnDjiQl3F/U0v/gedQmt51vRA==
+"@vercel/next@43.0.2":
+  version "43.0.2"
+  resolved "https://registry.yarnpkg.com/@vercel/next/-/next-43.0.2.tgz#c34568e60abc2108d7c100d6c5deeb79c8b11e93"
+  integrity sha512-mah/PeVqjQNHRF70Rj2k9KwVKt9j55Yej1YAIkEI8PiOl+VT2DaAMeiMjkYfYTjslbUlWTIyuNJRTc7ts+J2/Q==
   dependencies:
-    "@vercel/container" "39.0.1"
+    "@vercel/container" "39.1.0"
     "@vercel/nft" "1.11.2"
 
 "@vercel/nft@1.11.2":
@@ -6779,45 +6779,45 @@
     oxc-parser "0.121.0"
     ts-morph "12.0.0"
 
-"@vercel/vc-native-darwin-arm64@69.10.0":
-  version "69.10.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-darwin-arm64/-/vc-native-darwin-arm64-69.10.0.tgz#7ca0541f5418aaab530750e65b3dd07feba0e752"
-  integrity sha512-ld79DQ2Tj22cZs942uKAvzrkjwQBp4JLxtWmDbe+DxvsuikBDakf5fuAZISDOcGColtp+w5Av9NbiYnXA9A/nQ==
+"@vercel/vc-native-darwin-arm64@69.11.1":
+  version "69.11.1"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-darwin-arm64/-/vc-native-darwin-arm64-69.11.1.tgz#dfaa0d746efddd0b865c6ebf11cb627ced01726d"
+  integrity sha512-zeqBkaGLauyFDo6K2vcRmPMN4/e1TPhAIAOKSbrUkppWM/qLjb/PZjn8DFDAsDpIATN89S/MSEFdH0uhmou2rw==
 
-"@vercel/vc-native-darwin-x64@69.10.0":
-  version "69.10.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-darwin-x64/-/vc-native-darwin-x64-69.10.0.tgz#66ef2ef5acf4cf177838a30c1a3e54f3cbb0855d"
-  integrity sha512-FJET8eOcTz/xYFEMxImbEsligJMrRu8Y4gKDMRg/BZ+xawsl17iRTYTaL17ZiSoEVJ3aBxKQApAQjupqYnR2+g==
+"@vercel/vc-native-darwin-x64@69.11.1":
+  version "69.11.1"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-darwin-x64/-/vc-native-darwin-x64-69.11.1.tgz#c41492e05a726880ca911e5be85ae1f8afe3a314"
+  integrity sha512-MeOhTpV3H4scEuWNjudVzkeNkFXbWcUlWvtN+BGzCR71a5bGMR8Q9/SkhO74lT6YzV8hIoX4lK2KdRij1Q1i6g==
 
-"@vercel/vc-native-linux-arm64-musl@69.10.0":
-  version "69.10.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-arm64-musl/-/vc-native-linux-arm64-musl-69.10.0.tgz#cf9511e64b3236af949989f311b7a9bf9eecb481"
-  integrity sha512-oNg5AbIpPMqNTIXB3DFZ1Dpp6doLvGyG5pTg2jJ2e3ABUAQdguJuwBjpp6IvDgPt1cwXtEGp921OuHLxGrkHRA==
+"@vercel/vc-native-linux-arm64-musl@69.11.1":
+  version "69.11.1"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-arm64-musl/-/vc-native-linux-arm64-musl-69.11.1.tgz#778569ded491a36ac34d91bcc757576307eeea2f"
+  integrity sha512-6QcS5CgzB89Jby9ATsZsUx5ajj6ndW16eHGASKi7FA39T82MZnIvUWi3jmiWdle4QeWHBuI15xuJlVWcY9YOmQ==
 
-"@vercel/vc-native-linux-arm64@69.10.0":
-  version "69.10.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-arm64/-/vc-native-linux-arm64-69.10.0.tgz#92ad56e707213a28065177f906091e3f9a06fef2"
-  integrity sha512-MEl15B5oSaW3jc0R8GR0/u2wnAbWrsoI/6P8rI9j3RlLW4ougzxvk1oD8tdx73BK5Ii/ME1M9dGe3sSAWa0DfA==
+"@vercel/vc-native-linux-arm64@69.11.1":
+  version "69.11.1"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-arm64/-/vc-native-linux-arm64-69.11.1.tgz#1eed73b968d48dc465924b89678f7509326b3998"
+  integrity sha512-Iv3NfOHcku8C3+W/N0RK3Ex3v5YuoKoYMRLLRQjKwmOcVaDQiCYbqTSRk1cdqp4HfpjnLaZUi80nwVhFU7gPlA==
 
-"@vercel/vc-native-linux-x64-musl@69.10.0":
-  version "69.10.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-x64-musl/-/vc-native-linux-x64-musl-69.10.0.tgz#07d186a9aeb602d18348bf1229d75a77f6811e17"
-  integrity sha512-jePYF9LV8i14NCTs1C8oPpl7PiVqRJ+8HCJUok29N4JDWTYi5l8sibTv+VEV+8yncuQ8argQqUzKFLeqvY0cvg==
+"@vercel/vc-native-linux-x64-musl@69.11.1":
+  version "69.11.1"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-x64-musl/-/vc-native-linux-x64-musl-69.11.1.tgz#840b0807f068c5e7e61bb962784d159c09c8cfb6"
+  integrity sha512-pYNmyB+sI/hjCy+JYvPOMQiOEvZqTgy+J1sE5bQhHdAntkKtLDxFm9kPIFAL49z0S6w4bgIpPUWfRAsJZc8emA==
 
-"@vercel/vc-native-linux-x64@69.10.0":
-  version "69.10.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-x64/-/vc-native-linux-x64-69.10.0.tgz#b3d2cfd9cc079e0f04deb32147379b921035af3a"
-  integrity sha512-g1AJXR62oV2bGto2FSTbmG5i37fRkyakpjqyFRF1OKO2sVw1s1W4hqxLVrUjJHkwXp79t2loyhpiV/CzENy+tA==
+"@vercel/vc-native-linux-x64@69.11.1":
+  version "69.11.1"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-x64/-/vc-native-linux-x64-69.11.1.tgz#238517acadb851c58cf5d1e48db3e34b79387393"
+  integrity sha512-mfJdf3c/9FQlJoJ++X4cmyoovCdRptVbYryh+PRa3oBg3f39JIZ94aCUzPpwtaaqTvSQSe+sbrIyk0NTgrRGHQ==
 
-"@vercel/vc-native-win32-arm64@69.10.0":
-  version "69.10.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-win32-arm64/-/vc-native-win32-arm64-69.10.0.tgz#74781999fe2c47848a87aad9758e2f7721cc21a4"
-  integrity sha512-9+99TcwHxZuMbICoFjmZLadjutyGyHfqRNUN1cgcR8aGJxdW1jozMok1LbeexVOAlc5pQ4dpQga/t2vfZ7DhVg==
+"@vercel/vc-native-win32-arm64@69.11.1":
+  version "69.11.1"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-win32-arm64/-/vc-native-win32-arm64-69.11.1.tgz#71516dceabbe12771db2d5d833fccdfd8aa4afd0"
+  integrity sha512-wVPJB8pn217KAwbF04vKdsbEGWRBv+0tJvFFSYo3CKOufLt7wM8rnQ1Em3lJ/CmzTDtIvC+i5kZrnS6pS9MwmA==
 
-"@vercel/vc-native-win32-x64@69.10.0":
-  version "69.10.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-win32-x64/-/vc-native-win32-x64-69.10.0.tgz#656cffeafae344c0d96f14dbec6d03260db47a33"
-  integrity sha512-3+g5yeh/ubbiZ0q3/HOFpjHq4GBjzV49dKWrw+9frMWL/wRJa180iCNTQfrECzJ7pv4c1gI0G+QohC0tM8jFfA==
+"@vercel/vc-native-win32-x64@69.11.1":
+  version "69.11.1"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-win32-x64/-/vc-native-win32-x64-69.11.1.tgz#0a4956c4b22473313f2a4696043f9a4f82cc15ae"
+  integrity sha512-kH52jsAWQUby/4iKuQi2xiF9TYwKf7PKi1WYeoU8ySl9UekFmueZP6rMpquJyF6PwTOP8+4CZ/NZxL5Gzt91iA==
 
 "@webassemblyjs/ast@1.11.1":
   version "1.11.1"
@@ -19595,20 +19595,20 @@ vary@^1, vary@^1.1.2, vary@~1.1.2:
   resolved "https://registry.yarnpkg.com/vary/-/vary-1.1.2.tgz#2299f02c6ded30d4a5961b0b9f74524a18f634fc"
   integrity sha1-IpnwLG3tMNSllhsLn3RSShj2NPw=
 
-vercel@69.10.0:
-  version "69.10.0"
-  resolved "https://registry.yarnpkg.com/vercel/-/vercel-69.10.0.tgz#e6f6ebdb37040669c64a835a1f5034bb37e8732e"
-  integrity sha512-9A8HJTjebi+OjMTWd/iZkFBO08zWGviRe2kPcxZymbFor8JeiEvklOgq1rTjaW/jddOBp1HoIWU1j6EplJLPLg==
+vercel@69.11.1:
+  version "69.11.1"
+  resolved "https://registry.yarnpkg.com/vercel/-/vercel-69.11.1.tgz#fa6a096a4d2b6c0353b8c276bd95fdc6e6330bd3"
+  integrity sha512-qQuWs+ENDhSmqf8Om4GCkG/7po7/HhrhdbmIp+ndhNaUGZ6BIskXw9Ld5c/k+QArP5VKi8ncecdsxFAFtEXWgw==
   optionalDependencies:
-    "@vercel/cli-support" "69.10.0"
-    "@vercel/vc-native-darwin-arm64" "69.10.0"
-    "@vercel/vc-native-darwin-x64" "69.10.0"
-    "@vercel/vc-native-linux-arm64" "69.10.0"
-    "@vercel/vc-native-linux-arm64-musl" "69.10.0"
-    "@vercel/vc-native-linux-x64" "69.10.0"
-    "@vercel/vc-native-linux-x64-musl" "69.10.0"
-    "@vercel/vc-native-win32-arm64" "69.10.0"
-    "@vercel/vc-native-win32-x64" "69.10.0"
+    "@vercel/cli-support" "69.11.1"
+    "@vercel/vc-native-darwin-arm64" "69.11.1"
+    "@vercel/vc-native-darwin-x64" "69.11.1"
+    "@vercel/vc-native-linux-arm64" "69.11.1"
+    "@vercel/vc-native-linux-arm64-musl" "69.11.1"
+    "@vercel/vc-native-linux-x64" "69.11.1"
+    "@vercel/vc-native-linux-x64-musl" "69.11.1"
+    "@vercel/vc-native-win32-arm64" "69.11.1"
+    "@vercel/vc-native-win32-x64" "69.11.1"
 
 w3c-hr-time@^1.0.2:
   version "1.0.2"
